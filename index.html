@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Utkarsh Shukla — Developer Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.15.1/devicon.min.css"/>
+</head>
+<body>
+
+  <!-- Cursor Glow -->
+  <div class="cursor-glow" id="cursorGlow"></div>
+
+  <!-- Scroll Progress -->
+  <div class="scroll-progress" id="scrollProgress"></div>
+
+  <!-- Background Canvas -->
+  <canvas id="bgCanvas"></canvas>
+
+  <!-- NAV -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-logo">US<span class="dot">.</span></div>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#hero" class="nav-link active">Home</a></li>
+      <li><a href="#about" class="nav-link">About</a></li>
+      <li><a href="#skills" class="nav-link">Skills</a></li>
+      <li><a href="#projects" class="nav-link">Projects</a></li>
+      <li><a href="#contact" class="nav-link">Contact</a></li>
+    </ul>
+    <a href="mailto:utkarsh.shukla_cs24@gla.ac.in" class="nav-cta">Hire Me</a>
+    <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <div class="hero-content">
+      <div class="hero-badge reveal-up delay-1">👋 Available for Internships</div>
+      <h1 class="hero-name reveal-up delay-2">
+        <span class="line">Utkarsh</span>
+        <span class="line accent-glow">Shukla</span>
+      </h1>
+      <p class="hero-role reveal-up delay-3">
+        <span class="typed-text" id="typedText"></span><span class="cursor-blink">|</span>
+      </p>
+      <p class="hero-tagline reveal-up delay-4">
+        Building intelligent systems that bridge <em>machine learning</em> with <em>elegant interfaces</em>.
+      </p>
+      <div class="hero-actions reveal-up delay-5">
+        <a href="#projects" class="btn btn-primary">
+          <i class="fas fa-code"></i> View Projects
+        </a>
+        <a href="#contact" class="btn btn-ghost">
+          <i class="fas fa-paper-plane"></i> Let's Talk
+        </a>
+      </div>
+      <div class="hero-socials reveal-up delay-6">
+        <a href="https://github.com/utkarsh1333" target="_blank" class="social-chip"><i class="fab fa-github"></i> GitHub</a>
+        <a href="https://www.linkedin.com/in/utkarsh-shukla-6460432b7" target="_blank" class="social-chip"><i class="fab fa-linkedin"></i> LinkedIn</a>
+        <a href="mailto:utkarsh.shukla_cs24@gla.ac.in" class="social-chip"><i class="fas fa-envelope"></i> Email</a>
+      </div>
+    </div>
+    <div class="hero-visual reveal-right delay-3">
+      <div class="avatar-ring">
+        <div class="avatar-inner">
+          <div class="avatar-initials">US</div>
+        </div>
+        <div class="ring ring-1"></div>
+        <div class="ring ring-2"></div>
+        <div class="ring ring-3"></div>
+      </div>
+      <div class="floating-card card-1">
+        <i class="fas fa-brain"></i>
+        <span>ML Engineer</span>
+      </div>
+      <div class="floating-card card-2">
+        <i class="fas fa-trophy"></i>
+        <span>Rank #12</span>
+      </div>
+      <div class="floating-card card-3">
+        <i class="fas fa-bolt"></i>
+        <span>Full-Stack</span>
+      </div>
+    </div>
+    <div class="scroll-hint">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about" id="about">
+    <div class="container">
+      <div class="section-label reveal-up">About Me</div>
+      <h2 class="section-title reveal-up delay-1">Turning ideas into <span class="accent">reality</span></h2>
+      <div class="about-grid">
+        <div class="about-text reveal-left delay-2">
+          <p>I'm a <strong>Computer Science student</strong> at GLA University, Mathura, passionate about building AI-powered tools and clean web experiences. I thrive at the intersection of machine learning and full-stack development.</p>
+          <p>From training ML models on Kaggle datasets to integrating OpenAI APIs in production-grade apps, I love solving real-world problems with elegant technical solutions. I've ranked <strong>12th at Deviathon</strong>, organized by GLA University, and continue to push the limits of what I can build.</p>
+          <div class="about-stats">
+            <div class="stat-card">
+              <span class="stat-num">2+</span>
+              <span class="stat-label">Major Projects</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-num">#12</span>
+              <span class="stat-label">Deviathon Rank</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-num">10K+</span>
+              <span class="stat-label">Dataset Records</span>
+            </div>
+          </div>
+        </div>
+        <div class="about-cards reveal-right delay-3">
+          <div class="info-card">
+            <div class="info-icon"><i class="fas fa-graduation-cap"></i></div>
+            <div>
+              <div class="info-title">Education</div>
+              <div class="info-body">B.Tech CSE @ GLA University<br><span>Expected: June 2028</span></div>
+            </div>
+          </div>
+          <div class="info-card">
+            <div class="info-icon"><i class="fas fa-map-marker-alt"></i></div>
+            <div>
+              <div class="info-title">Location</div>
+              <div class="info-body">Sultanpur, Uttar Pradesh<br><span>India</span></div>
+            </div>
+          </div>
+          <div class="info-card">
+            <div class="info-icon"><i class="fas fa-fire"></i></div>
+            <div>
+              <div class="info-title">Interests</div>
+              <div class="info-body">AI / ML, Web Dev<br><span>Cloud & Open Source</span></div>
+            </div>
+          </div>
+          <div class="info-card">
+            <div class="info-icon"><i class="fab fa-google"></i></div>
+            <div>
+              <div class="info-title">Community</div>
+              <div class="info-body">Google Developer Groups<br><span>Active Member</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section class="skills" id="skills">
+    <div class="container">
+      <div class="section-label reveal-up">Technical Arsenal</div>
+      <h2 class="section-title reveal-up delay-1">Skills & <span class="accent">Technologies</span></h2>
+      <div class="skills-filter reveal-up delay-2">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="language">Languages</button>
+        <button class="filter-btn" data-filter="web">Web</button>
+        <button class="filter-btn" data-filter="ml">ML / AI</button>
+        <button class="filter-btn" data-filter="db">Database</button>
+      </div>
+      <div class="skills-grid" id="skillsGrid">
+        <div class="skill-card" data-category="language">
+          <i class="devicon-python-plain colored"></i>
+          <span>Python</span>
+        </div>
+        <div class="skill-card" data-category="language">
+          <i class="devicon-java-plain colored"></i>
+          <span>Java</span>
+        </div>
+        <div class="skill-card" data-category="web">
+          <i class="devicon-javascript-plain colored"></i>
+          <span>JavaScript</span>
+        </div>
+        <div class="skill-card" data-category="web">
+          <i class="devicon-html5-plain colored"></i>
+          <span>HTML5</span>
+        </div>
+        <div class="skill-card" data-category="web">
+          <i class="devicon-css3-plain colored"></i>
+          <span>CSS3</span>
+        </div>
+        <div class="skill-card" data-category="web">
+          <i class="devicon-nodejs-plain colored"></i>
+          <span>Node.js</span>
+        </div>
+        <div class="skill-card" data-category="ml">
+          <i class="devicon-pytorch-plain colored"></i>
+          <span>Scikit-Learn</span>
+        </div>
+        <div class="skill-card" data-category="ml">
+          <i class="fas fa-robot"></i>
+          <span>OpenAI API</span>
+        </div>
+        <div class="skill-card" data-category="ml">
+          <i class="devicon-pandas-plain colored"></i>
+          <span>Pandas</span>
+        </div>
+        <div class="skill-card" data-category="ml">
+          <i class="fas fa-brain"></i>
+          <span>NLP</span>
+        </div>
+        <div class="skill-card" data-category="db">
+          <i class="devicon-mysql-plain colored"></i>
+          <span>MySQL</span>
+        </div>
+        <div class="skill-card" data-category="web">
+          <i class="fas fa-chart-line"></i>
+          <span>Streamlit</span>
+        </div>
+        <div class="skill-card" data-category="ml">
+          <i class="fas fa-project-diagram"></i>
+          <span>Machine Learning</span>
+        </div>
+        <div class="skill-card" data-category="language">
+          <i class="devicon-git-plain colored"></i>
+          <span>Git</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section class="projects" id="projects">
+    <div class="container">
+      <div class="section-label reveal-up">What I've Built</div>
+      <h2 class="section-title reveal-up delay-1">Featured <span class="accent">Projects</span></h2>
+      <div class="projects-grid">
+
+        <div class="project-card reveal-up delay-2">
+          <div class="project-glow"></div>
+          <div class="project-header">
+            <div class="project-icon">🤖</div>
+            <div class="project-links">
+              <a href="https://github.com/utkarsh1333" target="_blank" class="project-link" title="GitHub"><i class="fab fa-github"></i></a>
+              <a href="#" class="project-link" title="Live Demo"><i class="fas fa-external-link-alt"></i></a>
+            </div>
+          </div>
+          <h3 class="project-title">AI Business Research Assistant</h3>
+          <p class="project-desc">An AI-driven assistant that automates business and market research using LLMs. Features real-time web data scraping, OpenAI integration, and a MySQL-backed persistent data layer.</p>
+          <div class="project-tech">
+            <span>HTML/CSS</span>
+            <span>JavaScript</span>
+            <span>Node.js</span>
+            <span>OpenAI API</span>
+            <span>MySQL</span>
+            <span>Streamlit</span>
+          </div>
+          <div class="project-footer">
+            <a href="https://github.com/utkarsh1333" target="_blank" class="btn btn-sm btn-ghost"><i class="fab fa-github"></i> Code</a>
+            <a href="#" class="btn btn-sm btn-primary"><i class="fas fa-play"></i> Live Demo</a>
+          </div>
+        </div>
+
+        <div class="project-card reveal-up delay-3">
+          <div class="project-glow"></div>
+          <div class="project-header">
+            <div class="project-icon">📄</div>
+            <div class="project-links">
+              <a href="https://github.com/utkarsh1333" target="_blank" class="project-link" title="GitHub"><i class="fab fa-github"></i></a>
+              <a href="#" class="project-link" title="Live Demo"><i class="fas fa-external-link-alt"></i></a>
+            </div>
+          </div>
+          <h3 class="project-title">ML-Powered Resume Screening System</h3>
+          <p class="project-desc">An intelligent resume screener using NLP and ML to automate candidate-job matching. Trained Logistic Regression and Random Forest models on a 10K Kaggle dataset with a real-time Streamlit interface.</p>
+          <div class="project-tech">
+            <span>Python</span>
+            <span>Streamlit</span>
+            <span>scikit-learn</span>
+            <span>NLP</span>
+            <span>Pandas</span>
+            <span>ML</span>
+          </div>
+          <div class="project-footer">
+            <a href="https://github.com/utkarsh1333" target="_blank" class="btn btn-sm btn-ghost"><i class="fab fa-github"></i> Code</a>
+            <a href="#" class="btn btn-sm btn-primary"><i class="fas fa-play"></i> Live Demo</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact" id="contact">
+    <div class="container">
+      <div class="section-label reveal-up">Get In Touch</div>
+      <h2 class="section-title reveal-up delay-1">Let's <span class="accent">Connect</span></h2>
+      <p class="contact-sub reveal-up delay-2">I'm currently open to internship opportunities and collaborative projects. Whether you have an idea or just want to say hello — my inbox is always open.</p>
+      <div class="contact-grid">
+        <div class="contact-info reveal-left delay-3">
+          <a href="mailto:utkarsh.shukla_cs24@gla.ac.in" class="contact-card">
+            <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+            <div>
+              <div class="contact-label">Email</div>
+              <div class="contact-value">utkarsh.shukla_cs24@gla.ac.in</div>
+            </div>
+          </a>
+          <a href="https://www.linkedin.com/in/utkarsh-shukla-6460432b7" target="_blank" class="contact-card">
+            <div class="contact-icon"><i class="fab fa-linkedin"></i></div>
+            <div>
+              <div class="contact-label">LinkedIn</div>
+              <div class="contact-value">utkarsh-shukla-6460432b7</div>
+            </div>
+          </a>
+          <a href="https://github.com/utkarsh1333" target="_blank" class="contact-card">
+            <div class="contact-icon"><i class="fab fa-github"></i></div>
+            <div>
+              <div class="contact-label">GitHub</div>
+              <div class="contact-value">github.com/utkarsh1333</div>
+            </div>
+          </a>
+          <div class="contact-card contact-location">
+            <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+            <div>
+              <div class="contact-label">Location</div>
+              <div class="contact-value">Sultanpur, Uttar Pradesh, India</div>
+            </div>
+          </div>
+        </div>
+
+        <form class="contact-form reveal-right delay-3" id="contactForm">
+          <div class="form-group">
+            <label>Your Name</label>
+            <input type="text" placeholder="John Doe" required />
+          </div>
+          <div class="form-group">
+            <label>Your Email</label>
+            <input type="email" placeholder="john@example.com" required />
+          </div>
+          <div class="form-group">
+            <label>Subject</label>
+            <input type="text" placeholder="Internship Opportunity" />
+          </div>
+          <div class="form-group">
+            <label>Message</label>
+            <textarea rows="5" placeholder="Tell me about your project or opportunity..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full">
+            <i class="fas fa-paper-plane"></i> Send Message
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-logo">US<span class="dot">.</span></div>
+      <p>Designed & built by <strong>Utkarsh Shukla</strong> · 2025</p>
+      <div class="footer-links">
+        <a href="https://github.com/utkarsh1333" target="_blank"><i class="fab fa-github"></i></a>
+        <a href="https://www.linkedin.com/in/utkarsh-shukla-6460432b7" target="_blank"><i class="fab fa-linkedin"></i></a>
+        <a href="mailto:utkarsh.shukla_cs24@gla.ac.in"><i class="fas fa-envelope"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
